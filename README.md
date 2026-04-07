@@ -1,59 +1,62 @@
-# Frontend
+<div align="center">
+  <img src="public/assets/logo_hortlink.png" alt="HortiLink Logo" width="400" />
+  <p><strong>Web Interface: Experiência intuitiva para o marketplace de hortifrutis.</strong></p>
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.7.
+  <p>
+    <a href="#-sobre-o-front-end">Sobre</a> •
+    <a href="#-tecnologias">Tecnologias</a> •
+    <a href="#-funcionalidades">Funcionalidades</a> •
+    <a href="#-demonstração">Demonstração</a>
+  </p>
 
-## Development server
+  <p align="center">
+    <img src="https://img.shields.io/badge/Status-Concluído-brightgreen?style=for-the-badge" alt="Status">
+    <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular">
+    <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+    <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind">
+  </p>
+</div>
 
-To start a local development server, run:
+---
 
-```bash
-ng serve
-```
+## 🚀 Sobre o Front-end
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Este é o cliente Web do **HortiLink**, desenvolvido em Angular. A interface foi projetada para ser responsiva e intuitiva, permitindo que produtores gerenciem suas vendas e consumidores façam suas compras com facilidade.
 
-## Code scaffolding
+🔗 **[Acessar Landing Page do Projeto](https://edsss2.github.io/Landing-Page-HortiLInk/)**
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## 🛠 Tecnologias Utilizadas
 
-```bash
-ng generate component component-name
-```
+- **Angular 16+**: Framework principal para uma SPA (Single Page Application).
+- **TypeScript**: Desenvolvimento com tipagem forte e segura.
+- **TailwindCSS**: Estilização moderna e utilitária para componentes responsivos.
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## 📦 Funcionalidades Web
 
-```bash
-ng generate --help
-```
+- [x] **Fluxo de Autenticação:** Telas de Login e Cadastro integradas à API via JWT.
+- [x] **Catálogo Dinâmico:** Listagem com filtros por categoria e busca.
+- [x] **Dashboard do Vendedor:** Gráficos e indicadores de performance de vendas.
+- [x] **Carrinho de Compras:** Gestão de itens e checkout fluido.
 
-## Building
+## 🎥 Demonstração
 
-To build the project run:
+### 🛒 Fluxo de Compra
+![Demonstração de Compra](public/demo/compra_hortlink.gif)
 
-```bash
-ng build
-```
+### 📊 Dashboard do Vendedor
+![Dashboard do Vendedor](public/demo/Dashboard_vendedor.png)
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+## 📋 Pré-requisitos
+* **Node.js** (versão 18 ou superior).
+* **Angular CLI** instalado globalmente (`npm install -g @angular/cli`).
 
-## Running unit tests
+## ⚙️ Como executar
+1. Clone este repositório.
+2. Certifique-se de que o **Back-end** [Hortlink-API](https://github.com/edsss2/HortLink) está em execução.
+3. Execute `npm install` para as dependências.
+4. Inicie o servidor: `ng serve`.
+5. Acesse no navegador: `http://localhost:4200`.
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+## 📦 Tecnologias & Funcionalidades
+- **Stack:** Angular 16+, TypeScript, TailwindCSS.
+- **Destaques:** Dashboard responsivo, Carrinho de Compras e Catálogo dinâmico.
